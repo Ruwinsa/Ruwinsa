@@ -25,3 +25,18 @@ I am particularly interested in information security, network security, system p
 
 ### Professional Goal
 To develop into a skilled Cybersecurity Engineer and contribute to building secure, reliable, and resilient digital environments.
+
+<!-- CONTACT -->
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sandali-ruwinsa">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:ruwinsajayaweera@outlook.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+  </a>
+  <a href="https://github.com/Ruwinsa">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
