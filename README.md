@@ -3,3 +3,25 @@
  
 ### Hi, I'm Sandali Ruwinsa Jayaweera
 #### Aspiring Cybersecurity Engineer | Computing Undergraduate | Tech Enthusiast
+## About Me
+
+I am a Computer Science undergraduate at **LNBTI Japanese IT University**, pursuing a **BSc (Hons) Computer Science** degree through its academic partnership with the **University of the Highlands and Islands (UHI), Scotland**.
+
+With a strong interest in Cybersecurity and Information Technology, I am focused on developing the technical knowledge and practical skills required to pursue a career in **Cybersecurity Engineering**.
+
+I am particularly interested in information security, network security, system protection, and emerging technologies. I believe in continuous learning, problem-solving, and applying technology to address real-world challenges.
+
+### Education
+- **Degree:** BSc (Hons) Computer Science
+- **Institution:** LNBTI Japanese IT University
+- **Academic Partner:** University of the Highlands and Islands (UHI), Scotland
+
+### Career Interests
+- Cybersecurity Engineering
+- Network Security
+- Information Security
+- System Security
+- Emerging Technologies
+
+### Professional Goal
+To develop into a skilled Cybersecurity Engineer and contribute to building secure, reliable, and resilient digital environments.
