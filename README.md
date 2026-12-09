@@ -1,4 +1,4 @@
-<img width="900" height="550" alt="image" src="https://github.com/user-attachments/assets/8bd04326-b510-4848-a4bf-3a5f83228562" />
+<img width="900" height="360" alt="image" src="https://github.com/user-attachments/assets/8bd04326-b510-4848-a4bf-3a5f83228562" />
 <br>
  
 ### Hi, I'm Sandali Ruwinsa Jayaweera
@@ -43,11 +43,33 @@ I am particularly interested in information security, network security, system p
   <img src="https://img.shields.io/badge/Internet_of_Things-FF8C00?style=for-the-badge" />
 </p>
 
+
+### Currently Learning
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Computational_Thinking-008080?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IoT_&_Embedded_Prototyping-FFA500?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_&_Data-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mobile_&_Cloud-FFC0CB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Japanese_Language-E63946?style=for-the-badge" />
+</p>
+
+###  GitHub Statistics
+
+<p align="center">
+  
+       
+  <p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ruwinsa&theme=tokyonight&hide_border=true"
+   alt="GitHub Streak"/>     
+</p>
+
 ### Professional Goal
 To develop into a skilled Cybersecurity Engineer and contribute to building secure, reliable, and resilient digital environments.
 
 <!-- CONTACT -->
-## 📫 Connect With Me
+
+### Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/sandali-ruwinsa">
@@ -59,4 +81,18 @@ To develop into a skilled Cybersecurity Engineer and contribute to building secu
   <a href="https://github.com/Ruwinsa">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
   </a>
+</p>
+
+<!-- PROFILE VISIT COUNTER -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Ruwinsa&label=Profile%20Views&color=blue&style=flat"
+       alt="Profile Views"/>
+</p>
+
+<h3 align="center">
+  ⭐ Thank you for visiting my GitHub profile! ⭐
+</h3>
+
+<p align="center">
+  <i>"Learning today, building tomorrow."</i>
 </p>
