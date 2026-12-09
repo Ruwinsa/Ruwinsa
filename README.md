@@ -23,6 +23,26 @@ I am particularly interested in information security, network security, system p
 - System Security
 - Emerging Technologies
 
+  ### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c" />
+</p>
+
+### Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,figma" />
+</p>
+
+### Core Knowledge
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Computational_Thinking-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Digital_Problem_Solving-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Internet_of_Things-FF8C00?style=for-the-badge" />
+</p>
+
 ### Professional Goal
 To develop into a skilled Cybersecurity Engineer and contribute to building secure, reliable, and resilient digital environments.
 
